@@ -31,7 +31,7 @@
 | HS01_4738_1.31.317_240_onlyforyou | Env_A | |
 | HS01_4740_1.30.344_264_口语大赛_onlyforyou | Env_A | |
 | HS01_4741_1.29.696_264_onlyforyou | Env_A | |
-| HS01_4742_1.29.341_264_wertyuilife | Env_A | |
+| HS01_4742_1.29.341_264_wertyuilife_CirnoNya | Env_A | |
 | HS02_5874_2.02.751_240_onlyforyou | Env_A | |
 | HS02_5885_1.57.481_264_0x386 | Env_A | |
 | HS03_4906_1.56.934_240_onlyforyou | Env_A | |
